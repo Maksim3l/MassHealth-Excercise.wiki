@@ -6,9 +6,9 @@ Welcome to the official wiki for **MassHealth**, your personalized fitness track
 
 MassHealth is a cross-platform fitness application that empowers users to improve their physical well-being with personalized workout routines. It adapts dynamically to your health conditions, fitness level, and preferences.
 
-<div style="text-align: center;">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/8fb72adb-1f31-446b-9697-0ae9cd88cdc1" alt="MassHealthLogo">
-</div>
+</p>
 
 ---
 
