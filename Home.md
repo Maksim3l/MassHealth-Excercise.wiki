@@ -14,7 +14,7 @@ MassHealth is a cross-platform fitness application that empowers users to improv
 
 ## 🔑 Key Features
 
-- **Tailored Workouts:** AI-driven routines that adjust to your personal fitness level and goals.
+- **Tailored Workouts:** AI-driven (eventualy) routines that adjust to your personal fitness level and goals.
 - **Rich Exercise Library:** Sourced from [Muscle Wiki](https://musclewiki.com), [Muscle & Strength](https://www.muscleandstrength.com), and [Free Exercise DB](https://github.com/drksv/free-exercise-gym).
 - **GPS Integration:** Track your running routes in real time.
 - **Detailed Progress Reports:** Visual analytics to measure improvement.
