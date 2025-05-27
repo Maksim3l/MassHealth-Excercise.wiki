@@ -4,7 +4,7 @@ Welcome to the official wiki for **MassHealth**, your personalized fitness track
 
 ---
 
-## 🚀 What is MassHealth?
+## What is MassHealth?
 
 MassHealth is a cross-platform fitness application that empowers users to improve their physical well-being with personalized workout routines. It adapts dynamically to your health conditions, fitness level, and preferences.
 
@@ -12,7 +12,7 @@ MassHealth is a cross-platform fitness application that empowers users to improv
 
 ---
 
-## 🔑 Key Features
+## Key Features
 
 - **Tailored Workouts:** AI-driven (eventualy) routines that adjust to your personal fitness level and goals.
 - **Rich Exercise Library:** Sourced from [Muscle Wiki](https://musclewiki.com), [Muscle & Strength](https://www.muscleandstrength.com), and [Free Exercise DB](https://github.com/drksv/free-exercise-gym).
@@ -23,7 +23,7 @@ MassHealth is a cross-platform fitness application that empowers users to improv
 
 ---
 
-## 📁 Wiki Navigation
+## Wiki Navigation
 
 Use the following pages to explore the project:
 
@@ -33,7 +33,7 @@ Use the following pages to explore the project:
 
 ---
 
-## 🛠 Tech Stack Overview
+## Tech Stack Overview
 
 | Area            | Technology              |
 |-----------------|-------------------------|
@@ -45,7 +45,7 @@ Use the following pages to explore the project:
 
 ---
 
-## 👤 Project Team
+## Project Team
 
 **Contributors**
 - Maksim Loknar
