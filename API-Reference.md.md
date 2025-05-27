@@ -1,9 +1,7 @@
-# Face Verification API
-
 This API provides face verification functionality using a pre-trained deep learning model. It supports comparing individual images, verifying user identities based on stored images, and batch comparisons.
 
-## API Endpoints
-### 1. GET /health
+# API Endpoints
+## 1. GET /health
 
 Health check for the API and system.
 Response Example:
@@ -22,7 +20,7 @@ Response Example:
 }
 ```
 
-### 2. GET /model_info
+## 2. GET /model_info
 
 Returns basic information about the loaded face verification model.
 Response:
@@ -37,7 +35,7 @@ Response:
 }
 ```
 
-### 3. POST /compare
+## 3. POST /compare
 
 Compare two base64-encoded face images.
 Request Body:
@@ -65,7 +63,7 @@ Notes:
 * Default threshold: 0.5
 * confidence is categorized as low, medium, or high based on closeness to the threshold.
 
-### 4. POST /verify_user
+## 4. POST /verify_user
 
 Verify a list of user-provided images against stored verification images on Supabase.
 Request Body:
@@ -107,7 +105,7 @@ Errors:
 * 503: Model not loaded or Supabase not connected.
 * 400: Missing userId or images.
 
-### 5. POST /batch_compare
+## 5. POST /batch_compare
 
 Compare multiple image pairs at once.
 Request Body:
@@ -150,7 +148,7 @@ Notes:
 * Accepts up to 10 pairs.
 * Returns both a summary and detailed diagnostic info.
 
-## Model Information
+# Model Information
 
 * Format: .h5 Keras model
 * Input shape: (100, 100, 3)
@@ -158,19 +156,19 @@ Notes:
 * Custom layers:
      * L1Dist, EuclideanDistance, ContrastiveLoss, Cast
 
-## Supabase Integration
+# Supabase Integration
 
     Used to store and retrieve verification images
     Bucket: `images`
     Path: `<userId>/verify1.jpg, ..., verify10.jpg`
 
-## Security & Limits
+# Security & Limits
 * Max 10 images per request (`/verify_user`)
 * Threshold adjustable per request
 * Does not currently support authentication/authorization
 * Avoid sending full images in logs for privacy
 
-## Error Handling
+# Error Handling
 |Status|Message|
 |:------:|:------|
 |400|Missing fields (e.g. image1, userId)|
