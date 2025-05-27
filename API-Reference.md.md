@@ -171,8 +171,8 @@ Notes:
 * Avoid sending full images in logs for privacy
 
 ## Error Handling
-|Status||Message|
-|------|------|
+|Status|Message|
+|:------:|:------|
 |400|Missing fields (e.g. image1, userId)|
 |404|No images found in Supabase|
 |500|Internal server error|
