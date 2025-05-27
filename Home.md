@@ -29,11 +29,7 @@ Use the following pages to explore the project:
 
 - [Getting Started](./Getting-Started.md)
 - [System Architecture](./System-Architecture.md)
-- [Development Guide](./Development-Guide.md)
 - [API Reference](./API-Reference.md)
-- [UI/UX Guidelines](./UI-UX-Guidelines.md)
-- [FAQ](./FAQ.md)
-- [Troubleshooting](./Troubleshooting.md)
 
 ---
 
