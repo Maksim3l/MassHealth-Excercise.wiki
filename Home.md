@@ -40,7 +40,7 @@ Use the following pages to explore the project:
 | Frontend        | React                   |
 | Backend         | Supabase                |
 | Containerization| Docker, Docker Compose  |
-| Authentication  | SSO (Google, Apple, Microsoft), Face Recognition |
+| Authentication  | SSO (Google, Apple), Face Recognition |
 | Dev Tools       | VS Code, Jira, GitHub   |
 
 ---
