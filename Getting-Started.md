@@ -46,15 +46,19 @@ In home.tsx (for sleep and calories) and activity.tsx (for steps, distance):
 
 Adjust this logic based on your platform and hook readiness. 
 (Expo go -> comment everyhting out; Android/IOS -> comment out ios or android)
+- Installation for iOS Health App: https://github.com/agencyenterprise/react-native-health 
+- Installation for android Health Connect App: https://github.com/matinzd/react-native-health-connect
+- Tutorial for both: https://www.notjust.dev/projects/step-counter/apple-healthkit
 
 # MQTT Setup
 
-1. Start MQTT docker with start.ps1
-2. Install MQTT Explorer for visualizing MQTT topics.
+1. Start MQTT docker with start.ps1 or docker-compose up (you have to manually change ips in react native code)
+2. Install MQTT Explorer for visualizing MQTT topics. 
 3. Connect with:
    - Host: localhost or your IP (same as used in GlobalDataProvider.tsx)
    - Port: 1883
    - Leave user authentication disabled (unless configured)
+4. When we start the app we should see users ids each with their location, username, timestamp and presence state
 
 # In App Location Services & Map
 
@@ -62,8 +66,6 @@ Adjust this logic based on your platform and hook readiness.
 - After launching the app:
    - You should see your location on the map.
    - Your location should publish to MQTT.
-- If the first connection fails but it recovers automatically, so it's fine.
-- If it persists, check the console for MQTT subscription or publishing errors.
 
 # Profiles & Testing
 
@@ -80,3 +82,4 @@ Adjust this logic based on your platform and hook readiness.
    - Go to profile.tsx
    - Sign out, then log in again
 - The token cannot be refreshed; reauthentication is required.
+- ATTENTION! This is a temporary Supabase self hosted bug that can be solved
