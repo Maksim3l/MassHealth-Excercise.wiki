@@ -16,7 +16,8 @@ MassHealth is a cross-platform fitness application that empowers users to improv
 
 - **Tailored Workouts:** AI-driven (eventualy) routines that adjust to your personal fitness level and goals.
 - **Rich Exercise Library:** Sourced from [Muscle Wiki](https://musclewiki.com), [Muscle & Strength](https://www.muscleandstrength.com), and [Free Exercise DB](https://github.com/drksv/free-exercise-gym).
-- **GPS Integration:** Track your running routes in real time.
+- **Connection with friends:** Create friendships and share ur progress and workout with them 
+- **GPS Integration:** It is about seeing ur friends location and inviting them to a workout nearby
 - **Detailed Progress Reports:** Visual analytics to measure improvement.
 - **Multi-Platform Access:** Works on web, tablets, Android, and iOS.
 - **Custom Workouts:** Create and save routines that suit your style.
@@ -37,10 +38,10 @@ Use the following pages to explore the project:
 
 | Area            | Technology              |
 |-----------------|-------------------------|
-| Frontend        | React                   |
-| Backend         | Supabase                |
+| Frontend        | Expo react native       |
+| Backend         | Supabase self hosted    |
 | Containerization| Docker, Docker Compose  |
-| Authentication  | SSO (Google, Apple), Face Recognition |
+| Authentication  | SSO (Google, Apple - to be integrated later), Face Recognition |
 | Dev Tools       | VS Code, Jira, GitHub   |
 
 ---
